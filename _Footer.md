@@ -1,6 +1,0 @@
- 
-***
-
-Best Regards,   
-**ShutAP** - Developer
-
